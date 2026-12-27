@@ -42,19 +42,26 @@
 
 ### Featured projects
 
-**AI**
+**Desktop apps**
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**RemoteDesk**](https://github.com/Vansh1252/remote-desktop) | Windows remote desktop app: streams the screen over WebRTC (H.264, up to 60 fps) with remote mouse, keyboard, clipboard and file transfer. The password is never sent (SPAKE2) | Rust · Tauri · React · TypeScript · Node · WebRTC |
+| [**Pointy**](https://github.com/Vansh1252/pointy) · [1-minute demo](https://github.com/Vansh1252/pointy/blob/main/docs/media/pointy-demo.mp4) | Voice-controlled Windows assistant that reads your screen, answers out loud and points at the right button | Python · Electron · Local and cloud vision models |
+
+**AI web apps**
 
 | Project | What it is | Stack |
 |---|---|---|
 | [**RagModel**](https://github.com/Vansh1252/RagModel) | Full-stack RAG chatbot: upload documents, index them in Pinecone and chat with an assistant that answers from your own knowledge base | React · Node · TypeScript · OpenAI · Pinecone · Postgres |
-| [**AI Onboarding & Proposal Generator**](https://github.com/Vansh1252/projkecyt) · [live](https://projkecyt.vercel.app) | Multi-step business onboarding where OpenAI recommends services, then a PDF proposal is generated and emailed | Next.js · TypeScript · OpenAI · Supabase · Puppeteer |
+| [**AI Onboarding & Proposal Generator**](https://github.com/Vansh1252/projkecyt) | Multi-step business onboarding where OpenAI recommends services, then a PDF proposal is generated and emailed | Next.js · TypeScript · OpenAI · Supabase · Puppeteer |
 
 **Full-stack products**
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Tutoring Platform**: [backend](https://github.com/Vansh1252/node_project_sql) · [admin panel](https://github.com/Vansh1252/react-frontend) · [live](https://react-frontend-2pxh.vercel.app) | Students, tutors, weekly availability, recurring slot booking, Razorpay payments and real-time updates | Node · Express · MySQL · Sequelize · Socket.IO · Jest · React |
-| **School Management System**: [backend](https://github.com/Vansh1252/school-mangement-backend-) · [frontend](https://github.com/Vansh1252/school-management-frontend) | Students, teachers, parents, classes, fees, expenses and events with role-based access | Node · Express · MongoDB · JWT · React · MUI · Chart.js |
+| [**Tutoring Platform (admin panel)**](https://github.com/Vansh1252/react-frontend) | Students, tutors, weekly availability, recurring slot booking, Razorpay payments and real-time updates | Node · Express · MySQL · Sequelize · Socket.IO · Jest · React |
+| **School Management System**: [frontend](https://github.com/Vansh1252/school-management-frontend) | Students, teachers, parents, classes, fees, expenses and events with role-based access | Node · Express · MongoDB · JWT · React · MUI · Chart.js |
 | [**VideoTube**](https://github.com/Vansh1252/youtubecloneBD) | YouTube-style backend: videos, subscriptions, playlists, comments, likes and a channel dashboard | Node · Express · MongoDB · Cloudinary · JWT |
 
 <details>
@@ -63,12 +70,8 @@
 
 | Project | What it is |
 |---|---|
-| [E-commerce backend](https://github.com/Vansh1252/goldibackennd1) | Admin and customer APIs for products, cart, orders, repairs and samples |
 | [Face recognition app](https://github.com/Vansh1252/face-detection) | Electron + face-api.js desktop app with real-time recognition |
-| [Blogging backend](https://github.com/Vansh1252/bloggingBD) | Articles, comments and likes with JWT auth |
-| [To-do backend](https://github.com/Vansh1252/todoListBD) | Tasks with email verification and JWT login |
-| [DreamBox website](https://github.com/Vansh1252/dreamBox-project) · [live](https://dream-box-project.vercel.app) | Business site for a Dubai video production company |
-| [Resume site](https://github.com/Vansh1252/resume) | Personal portfolio built with Express and EJS |
+| [DreamBox website](https://dream-box-project.vercel.app) | Business site for a Dubai video production company |
 
 </details>
 
